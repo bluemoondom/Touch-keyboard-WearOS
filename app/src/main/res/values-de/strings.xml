@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_label">TouchKeyboard – Handschrift</string>
+    <string name="switch_label">Tastatur wechseln</string>
+    <string name="hint_draw">Buchstaben zeichnen</string>
+    <string name="mode_all">ALLE</string>
+    <string name="model_error">Modell konnte nicht geladen werden</string>
+    <string name="status_active">Aktive Tastatur: %1$s</string>
+    <string name="status_not_enabled">TouchKeyboard ist noch nicht aktiviert.</string>
+    <string name="btn_use_touch">TouchKeyboard verwenden</string>
+    <string name="btn_use_other">Zu %1$s wechseln</string>
+    <string name="btn_settings">Tastatureinstellungen</string>
+    <string name="help_grant">Einmalige Einrichtung per ADB (danach wechselt die Uhr die Tastatur selbst):</string>
+    <string name="try_here">Hier ausprobieren</string>
+    <string name="switched_to">Tastatur: %1$s</string>
+    <string name="switch_failed">Tastatur konnte nicht gewechselt werden.</string>
+    <string name="about_model">Handschriftmodell: MLP 784–192–47, trainiert mit EMNIST, aus micropython-touch-keyboard.</string>
+</resources>

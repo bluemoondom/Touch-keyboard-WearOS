@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_label">TouchKeyboard – psaní prstem</string>
+    <string name="switch_label">Přepnout klávesnici</string>
+    <string name="hint_draw">Nakreslete písmeno</string>
+    <string name="mode_all">VŠE</string>
+    <string name="model_error">Model se nepodařilo načíst</string>
+    <string name="status_active">Aktivní klávesnice: %1$s</string>
+    <string name="status_not_enabled">TouchKeyboard ještě není zapnutá.</string>
+    <string name="btn_use_touch">Použít TouchKeyboard</string>
+    <string name="btn_use_other">Přepnout na %1$s</string>
+    <string name="btn_settings">Nastavení klávesnice</string>
+    <string name="help_grant">Jednorázové nastavení přes ADB (hodinky pak umí klávesnice přepínat samy):</string>
+    <string name="try_here">Vyzkoušejte zde</string>
+    <string name="switched_to">Klávesnice: %1$s</string>
+    <string name="switch_failed">Klávesnici se nepodařilo přepnout.</string>
+    <string name="about_model">Model písma: MLP 784–192–47 trénovaný na EMNIST, z projektu micropython-touch-keyboard.</string>
+</resources>

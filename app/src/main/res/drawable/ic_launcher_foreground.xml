@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A letter "A" drawn with a finger, and a text cursor -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M37,73 L52,35 L67,73 M43,60 L61,60"
+        android:strokeWidth="6"
+        android:strokeColor="#F0F0F5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M74,44 L74,74"
+        android:strokeWidth="3"
+        android:strokeColor="#DCD278"
+        android:strokeLineCap="round" />
+</vector>

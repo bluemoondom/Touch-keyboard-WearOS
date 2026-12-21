@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">TouchKeyboard</string>
+    <string name="ime_label">TouchKeyboard – handwriting</string>
+    <string name="switch_label">Switch keyboard</string>
+    <string name="hint_draw">Draw a letter</string>
+    <string name="mode_all">ALL</string>
+    <string name="model_error">Model failed to load</string>
+    <string name="status_active">Active keyboard: %1$s</string>
+    <string name="status_not_enabled">TouchKeyboard is not enabled yet.</string>
+    <string name="btn_use_touch">Use TouchKeyboard</string>
+    <string name="btn_use_other">Switch to %1$s</string>
+    <string name="btn_settings">Keyboard settings</string>
+    <string name="help_grant">One-time setup over ADB (then the watch can switch keyboards by itself):</string>
+    <string name="try_here">Try it here</string>
+    <string name="switched_to">Keyboard: %1$s</string>
+    <string name="switch_failed">Could not switch the keyboard.</string>
+    <string name="about_model">Handwriting model: MLP 784–192–47 trained on EMNIST, from micropython-touch-keyboard.</string>
+</resources>

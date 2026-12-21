@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TouchKeyboard has its own ⌨ key, so the system may rely on it for switching. -->
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="cz.touchkeyboard.wear.SetupActivity"
+    android:supportsSwitchingToNextInputMethod="true" />

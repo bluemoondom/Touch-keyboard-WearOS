@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keyboard with two arrows: switch keyboard -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M38,52 L70,52 Q73,52 73,55 L73,71 Q73,74 70,74 L38,74 Q35,74 35,71 L35,55 Q35,52 38,52 Z M45,68 L63,68"
+        android:strokeWidth="3"
+        android:strokeColor="#C8FFFA"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M41,58 L43,58 M48,58 L50,58 M55,58 L57,58 M62,58 L64,58 M67,58 L67,58"
+        android:strokeWidth="3"
+        android:strokeColor="#C8FFFA"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M40,39 L66,39 M60,33 L66,39 L60,45"
+        android:strokeWidth="3.5"
+        android:strokeColor="#50DC78"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

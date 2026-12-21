@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ime_label">TouchKeyboard – écriture au doigt</string>
+    <string name="switch_label">Changer de clavier</string>
+    <string name="hint_draw">Dessinez une lettre</string>
+    <string name="mode_all">TOUT</string>
+    <string name="model_error">Impossible de charger le modèle</string>
+    <string name="status_active">Clavier actif\u00A0: %1$s</string>
+    <string name="status_not_enabled">TouchKeyboard n’est pas encore activé.</string>
+    <string name="btn_use_touch">Utiliser TouchKeyboard</string>
+    <string name="btn_use_other">Passer à %1$s</string>
+    <string name="btn_settings">Paramètres du clavier</string>
+    <string name="help_grant">Configuration unique via ADB (la montre pourra ensuite changer de clavier seule)\u00A0:</string>
+    <string name="try_here">Essayez ici</string>
+    <string name="switched_to">Clavier\u00A0: %1$s</string>
+    <string name="switch_failed">Impossible de changer de clavier.</string>
+    <string name="about_model">Modèle d’écriture\u00A0: MLP 784–192–47 entraîné sur EMNIST, issu de micropython-touch-keyboard.</string>
+</resources>
